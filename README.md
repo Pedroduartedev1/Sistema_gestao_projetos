@@ -49,7 +49,7 @@ O código-fonte é rigorosamente organizado para separar a interface, as regras 
 Faça o download do arquivo `.zip` ou clone este repositório:
 
 ```bash
-git clone https://github.com/Pedroduartedev1/Sistema_gestao_projetos/tree/master
+git clone https://github.com/Pedroduartedev1/Sistema_gestao_projetos
 ```
 
 Abra a pasta do projeto em sua IDE de preferência (`IntelliJ IDEA`, `Eclipse` ou `VS Code`).  
